@@ -4418,3 +4418,40 @@ mark {
 .art-dots { grid-template-columns: repeat(5, 11px); gap: 4px; }
 .art-dots i { width: 11px; height: 11px; border-radius: 3px; }
 .art-chip { font-size: .7rem; padding: 5px 11px; }
+
+/* ---- Áreas: 6 tarjetas, una por área, con selector de versión */
+.tc-guide {
+  display: block; line-height: 1.6;
+  max-width: 900px; margin: 0 auto 18px; text-align: center;
+  font-size: .98rem; color: var(--ink);
+}
+.tc-guide span { vertical-align: middle; margin-right: 6px; display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--violet); color: #fff; font-size: .8rem; }
+.tc-pair { display: flex !important; flex-direction: column; }
+.tc-switch {
+  display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px;
+  margin: 0 0 6px; padding: 4px; border-radius: 14px; background: rgba(107,93,165,.1);
+}
+.tc-opt {
+  border: 0; cursor: pointer; font: inherit; font-size: .78rem; font-weight: 700; line-height: 1.2;
+  padding: 9px 8px; border-radius: 10px; background: transparent; color: var(--ink);
+  transition: background .2s, color .2s;
+}
+.tc-opt.is-on { background: var(--ink); color: #fff; box-shadow: 0 4px 12px rgba(22,35,60,.2); }
+.tc-opt:hover:not(.is-on) { background: rgba(255,255,255,.7); }
+.tc-single .tc-opt { cursor: default; text-align: center; }
+.tc-variant { display: flex; flex-direction: column; flex: 1 1 auto; }
+.tc-variant[hidden] { display: none !important; }
+@media (min-width: 861px) and (max-width: 1400px) {
+  .nav .btn-ghost span { display: none; }
+  .nav .btn-ghost { padding-left: 12px !important; padding-right: 12px !important; }
+  .nav { gap: 16px !important; }
+  .nav-links > a, .nav-links .nav-drop-trigger { padding: 8px 12px !important; }
+}
+@media (min-width: 861px) and (max-width: 1150px) {
+  .nav .btn-ghost { display: none !important; }
+  .nav-links > a, .nav-links .nav-drop-trigger { padding: 7px 9px !important; font-size: .8rem !important; }
+}
+@media (min-width: 861px) and (max-width: 980px) {
+  .nav-links > a[href="#preguntas"] { display: none; }
+  .nav .nav-cta .ic-cal { display: none; }
+}

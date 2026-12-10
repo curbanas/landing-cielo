@@ -722,3 +722,14 @@ form?.querySelectorAll("input, select").forEach((field) => {
   }, { rootMargin: "-45% 0px -50% 0px" });
   map.forEach((a, el) => io.observe(el));
 })();
+
+/* ---- Áreas: cada tarjeta muestra una versión a la vez (con espacio
+   flexible o con una alcoba más); el botón cambia plano, precio y lista */
+document.querySelectorAll(".tc-pair").forEach((card) => {
+  const opts = [...card.querySelectorAll("button.tc-opt")];
+  const panes = [...card.querySelectorAll(".tc-variant[data-v]")];
+  opts.forEach((b) => b.addEventListener("click", () => {
+    opts.forEach((o) => { const on = o === b; o.classList.toggle("is-on", on); o.setAttribute("aria-selected", String(on)); });
+    panes.forEach((p) => { p.hidden = p.dataset.v !== b.dataset.v; });
+  }));
+});
