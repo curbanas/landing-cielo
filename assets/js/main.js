@@ -733,3 +733,37 @@ document.querySelectorAll(".tc-pair").forEach((card) => {
     panes.forEach((p) => { p.hidden = p.dataset.v !== b.dataset.v; });
   }));
 });
+
+/* ---- Tu apartamento: pestañas (altura, espacio flexible, terraza) */
+(() => {
+  const box = document.querySelector(".apto");
+  if (!box) return;
+  const tabs = [...box.querySelectorAll(".apto-tab")];
+  const panels = [...box.querySelectorAll("[data-apto-panel]")];
+  const show = (k) => {
+    tabs.forEach((t) => { const on = t.dataset.apto === k; t.classList.toggle("is-on", on); t.setAttribute("aria-selected", String(on)); });
+    panels.forEach((p) => { p.hidden = p.dataset.aptoPanel !== k; });
+  };
+  tabs.forEach((t) => t.addEventListener("click", () => show(t.dataset.apto)));
+  const fromHash = () => {
+    const h = location.hash.slice(1);
+    if (h === "espacio-flexible") show("flexi");
+    else if (h === "terraza") show("terraza");
+  };
+  fromHash();
+  window.addEventListener("hashchange", fromHash);
+  document.querySelectorAll('a[href="#espacio-flexible"], a[href="#terraza"]').forEach((a) =>
+    a.addEventListener("click", () => setTimeout(fromHash, 0)));
+})();
+
+/* ---- Comparativo plegable */
+document.querySelectorAll(".compare-toggle").forEach((b) => {
+  const fold = document.getElementById(b.getAttribute("aria-controls"));
+  if (!fold) return;
+  b.addEventListener("click", () => {
+    const open = b.getAttribute("aria-expanded") !== "true";
+    b.setAttribute("aria-expanded", String(open));
+    fold.hidden = !open;
+    b.querySelector("span").textContent = open ? "Ocultar comparativo" : "Comparar las 11 opciones";
+  });
+});
