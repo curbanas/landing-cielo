@@ -4654,3 +4654,74 @@ mark {
 /* Orgánico queda con 3 fichas: las dos dobles arriba y el muro abajo, centrado */
 #zona-organico .zdet { grid-template-columns: repeat(2, 1fr) !important; max-width: 360px; }
 #zona-organico .zdet li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+/* ======================================================================
+   ZONAS SOCIALES · versión cinematográfica (10 dic)
+   - Pestañas = 4 tarjetas con foto de cada ambiente.
+   - El ambiente activo se ve en una imagen grande, con la lista de zonas
+     en una tarjeta de vidrio encima y las miniaturas en la esquina.
+   ====================================================================== */
+.ztabs { display: grid !important; grid-template-columns: repeat(4, 1fr); gap: 14px; border: 0 !important; padding: 0 !important; margin-bottom: 18px !important; }
+.ztab { position: relative; overflow: hidden; isolation: isolate; height: clamp(120px, 11vw, 160px); padding: 16px 18px !important; border-radius: 18px; display: grid !important; grid-template-columns: auto 1fr; grid-template-rows: 1fr auto auto; column-gap: 12px; align-items: end; text-align: left; color: #fff !important; box-shadow: 0 14px 30px -18px rgba(14,23,41,.6); transition: transform .3s cubic-bezier(.22,1,.36,1), box-shadow .3s; }
+.ztab .ztab-photo { position: absolute; inset: 0; width: 100% !important; height: 100% !important; object-fit: cover; border-radius: 0 !important; opacity: 1 !important; box-shadow: none !important; transform: none !important; z-index: -2; filter: saturate(.55) brightness(.72); transition: filter .35s, transform .6s cubic-bezier(.22,1,.36,1) !important; }
+.ztab::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(14,23,41,.05) 20%, rgba(14,23,41,.82)); }
+.ztab img:not(.ztab-photo) { grid-row: 2 / span 2; width: 46px !important; opacity: 1 !important; box-shadow: 0 0 0 2px rgba(255,255,255,.85) !important; transform: none !important; }
+.ztab span { grid-column: 2; font-size: clamp(1rem, 1.3vw, 1.25rem); font-weight: 800; line-height: 1.1; }
+.ztab small { grid-column: 2; font-size: .76rem; font-weight: 600; opacity: .85; line-height: 1.25; }
+.ztab:hover { transform: translateY(-3px); }
+.ztab:hover .ztab-photo { filter: saturate(.9) brightness(.82); transform: scale(1.05) !important; }
+.ztab.is-active { transform: translateY(-4px); box-shadow: 0 0 0 3px var(--zc, var(--violet)), 0 20px 36px -18px rgba(14,23,41,.7); }
+.ztab.is-active .ztab-photo { filter: none; }
+.ztab::after { left: 0 !important; right: 0 !important; bottom: 0 !important; height: 5px !important; z-index: 1; }
+
+@media (min-width: 1021px) {
+  .zones-tabs .zpanel-det.is-active { display: block !important; position: relative; padding-bottom: 0; }
+  .zones-tabs .zpanel-det .zviewer { position: relative; }
+  .zones-tabs .zpanel-det .zviewer-fig { border-radius: 24px; box-shadow: 0 30px 60px -30px rgba(14,23,41,.6); }
+  .zones-tabs .zpanel-det .zviewer-fig img { aspect-ratio: auto !important; height: clamp(560px, 72vh, 740px); max-height: none; }
+  .zones-tabs .zpanel-det .zviewer-fig figcaption { text-align: right; padding-right: 24px; padding-left: 40%; font-size: 1.05rem; }
+  .zones-tabs .zpanel-det .zpanel-copy {
+    position: absolute; z-index: 3; top: 22px; left: 22px; width: min(420px, 38%); max-height: calc(100% - 44px); overflow: auto;
+    padding: 26px 26px 22px; border-radius: 20px; color: #fff;
+    background: rgba(12,20,40,.66); backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2);
+    border: 1px solid rgba(255,255,255,.16); box-shadow: 0 20px 40px -20px rgba(0,0,0,.6);
+    scrollbar-width: thin;
+  }
+  .zones-tabs .zpanel-det .zpanel-copy h3 { color: #fff; font-size: clamp(1.5rem, 2.1vw, 2rem); margin-bottom: 16px; max-width: none; }
+  .zones-tabs .zpanel-det .zpanel-tag { color: color-mix(in srgb, var(--zc, #bdb5da) 55%, #fff); }
+  .zones-tabs .zpanel-det .zdet { display: flex !important; flex-wrap: wrap; gap: 8px; max-width: none !important; }
+  .zones-tabs .zpanel-det .zdet li { grid-column: auto !important; }
+  .zones-tabs .zpanel-det .zdet-item { flex-direction: row; gap: 9px; width: auto; padding: 5px 14px 5px 5px; border-radius: 999px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); color: #fff; font-size: .84rem; text-align: left; transition: background .2s, border-color .2s; }
+  .zones-tabs .zpanel-det .zdet-item img { width: 32px !important; box-shadow: none !important; }
+  .zones-tabs .zpanel-det button.zdet-item:hover { background: rgba(255,255,255,.2); }
+  .zones-tabs .zpanel-det .zdet-item.is-on { background: var(--zc, var(--violet)); border-color: transparent; color: #fff; }
+  .zones-tabs .zpanel-det .zdet-item.is-on img { box-shadow: none !important; }
+  .zones-tabs .zpanel-det .zdet-duo .zdet-item br { display: none; }
+  .zones-tabs .zpanel-det .zdet-duo .zdet-item small { display: none; }
+  .zones-tabs .zpanel-det .zduo-ics img + img { margin-left: -12px; }
+  .zones-tabs .zpanel-det .zdet-group { color: rgba(255,255,255,.75); border-bottom-color: rgba(255,255,255,.2); margin: 16px 0 10px; }
+  .zones-tabs .zpanel-det .zpanel-copy h3 + .zdet-group { margin-top: 0; }
+  .zones-tabs .zpanel-det .zviewer-thumbs { position: absolute; z-index: 3; right: 20px; top: 20px; margin: 0 !important; gap: 8px; }
+  .zones-tabs .zpanel-det .zviewer-thumb { width: 74px; border-radius: 12px; overflow: hidden; border: 2px solid rgba(255,255,255,.7); box-shadow: 0 8px 18px -8px rgba(0,0,0,.6); }
+  .zones-tabs .zpanel-det .zviewer-thumb.is-on { border-color: #fff; box-shadow: 0 0 0 3px var(--zc, var(--violet)); }
+}
+@media (max-width: 1020px) {
+  .ztabs { display: flex !important; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 calc(-1 * var(--pad-x)) 16px !important; padding: 6px var(--pad-x) 10px !important; scrollbar-width: none; }
+  .ztabs::-webkit-scrollbar { display: none; }
+  .ztab { flex: 0 0 62% !important; height: 120px; scroll-snap-align: start; }
+  .ztab img:not(.ztab-photo) { width: 38px !important; }
+}
+@media (min-width: 1021px) {
+  .zones-tabs .zpanel-det.is-active { padding-top: 0 !important; }
+  .zones-tabs .zpanel-det::before { content: none !important; display: none !important; }
+}
+.zones-tabs .zdet[hidden], .zones-tabs .zdet-group[hidden] { display: none !important; }
+.ztab span { grid-row: 2; align-self: end; }
+.ztab small { grid-row: 3; }
+.ztab img:not(.ztab-photo) { grid-row: 2 / span 2; align-self: center; }
+@media (min-width: 1021px) { .js .zones-tabs .zpanel-det .zviewer { position: relative; top: 0; } }
+@media (min-width: 1021px) {
+  .zones-tabs .zpanel-det .zpanel-copy .zsub-btn { color: rgba(255,255,255,.75) !important; }
+  .zones-tabs .zpanel-det .zpanel-copy .zsub-btn[aria-selected="true"] { color: #fff !important; background: var(--zc, var(--violet)) !important; }
+  .zones-tabs .zpanel-det .zpanel-copy .zsub-btn:hover { color: #fff !important; }
+}
