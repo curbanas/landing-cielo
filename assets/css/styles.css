@@ -4455,3 +4455,6 @@ mark {
   .nav-links > a[href="#preguntas"] { display: none; }
   .nav .nav-cta .ic-cal { display: none; }
 }
+
+/* ===== Fotos reales del apartamento modelo: 10 fotos (10 dic) ===== */
+.modelo-gal .zviewer-fig img { aspect-ratio: 4 / 3 !important; }
