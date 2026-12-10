@@ -4651,3 +4651,6 @@ mark {
 .zpin { position: absolute; left: var(--x); top: var(--y); z-index: 2; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px 6px 8px; border-radius: 999px; background: rgba(255,255,255,.94); color: var(--ink); font-size: .78rem; font-weight: 800; white-space: nowrap; box-shadow: 0 8px 20px -8px rgba(0,0,0,.6); pointer-events: none; }
 .zpin i { width: 10px; height: 10px; border-radius: 50%; background: #e8692a; animation: aptoDot 1.8s ease-out infinite; }
 @media (max-width: 1020px) { .zpin { left: var(--xm, var(--x)); font-size: .68rem; padding: 4px 9px 4px 6px; } }
+/* Orgánico queda con 3 fichas: las dos dobles arriba y el muro abajo, centrado */
+#zona-organico .zdet { grid-template-columns: repeat(2, 1fr) !important; max-width: 360px; }
+#zona-organico .zdet li:last-child:nth-child(odd) { grid-column: 1 / -1; }
