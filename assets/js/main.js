@@ -744,7 +744,24 @@ document.querySelectorAll(".tc-pair").forEach((card) => {
     tabs.forEach((t) => { const on = t.dataset.apto === k; t.classList.toggle("is-on", on); t.setAttribute("aria-selected", String(on)); });
     panels.forEach((p) => { p.hidden = p.dataset.aptoPanel !== k; });
   };
-  tabs.forEach((t) => t.addEventListener("click", () => show(t.dataset.apto)));
+  /* Mientras nadie toque, las pestañas avanzan solas cada 7 s (con barra
+     de progreso) y las demás dan un saltito para invitar a tocarlas. */
+  let timer = null, touched = false;
+  const order = tabs.map((t) => t.dataset.apto);
+  const stop = () => { touched = true; clearInterval(timer); box.classList.remove("is-auto"); box.classList.add("is-touched"); };
+  const step = () => {
+    const cur = order.indexOf(tabs.find((t) => t.classList.contains("is-on")).dataset.apto);
+    box.classList.remove("is-auto"); void box.offsetWidth; show(order[(cur + 1) % order.length]); box.classList.add("is-auto");
+  };
+  const nudge = () => { const tl = box.querySelector(".apto-tabs"); tl.classList.remove("is-nudge"); void tl.offsetWidth; tl.classList.add("is-nudge"); };
+  if ("IntersectionObserver" in window && !reduceMotion) {
+    new IntersectionObserver(([e]) => {
+      if (touched) return;
+      if (e.isIntersecting) { box.classList.add("is-auto"); nudge(); clearInterval(timer); timer = setInterval(step, 7000); }
+      else { clearInterval(timer); box.classList.remove("is-auto"); }
+    }, { threshold: 0.45 }).observe(box);
+  }
+  tabs.forEach((t) => t.addEventListener("click", () => { stop(); show(t.dataset.apto); }));
   const fromHash = () => {
     const h = location.hash.slice(1);
     if (h === "espacio-flexible") show("flexi");

@@ -4542,3 +4542,25 @@ mark {
   .where.where-ed .cuarto-list li b { grid-row: 1 / span 2; }
 }
 .apto-tab { align-content: center; }
+
+/* -- pestañas que invitan a tocar (10 dic) */
+.apto-tab { position: relative; overflow: hidden; grid-template-columns: auto; justify-items: center; }
+.apto-ic { width: 26px; height: 26px; margin-bottom: 4px; color: var(--violet); transition: transform .3s; }
+.apto-tab.is-on .apto-ic { color: #f4a46a; }
+.apto-tab:not(.is-on) { background: #fff; box-shadow: 0 6px 16px -10px rgba(14,23,41,.35); }
+.apto-tab:not(.is-on):hover { transform: translateY(-2px); box-shadow: 0 12px 24px -12px rgba(14,23,41,.45); }
+.apto-tab:not(.is-on):hover .apto-ic { transform: scale(1.15) rotate(-6deg); }
+.apto-tab:not(.is-on)::before { content: ""; position: absolute; top: 10px; right: 12px; width: 9px; height: 9px; border-radius: 50%; background: #e8692a; box-shadow: 0 0 0 0 rgba(232,105,42,.6); animation: aptoDot 1.8s ease-out infinite; }
+@keyframes aptoDot { 0% { box-shadow: 0 0 0 0 rgba(232,105,42,.6); } 80%, 100% { box-shadow: 0 0 0 10px rgba(232,105,42,0); } }
+.apto-tab.is-on::after { content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: 0; background: linear-gradient(90deg, #f4a46a, #e8692a); }
+.apto.is-auto .apto-tab.is-on::after { animation: aptoBar 7s linear forwards; }
+@keyframes aptoBar { to { width: 100%; } }
+.apto-tabs.is-nudge .apto-tab:not(.is-on) { animation: aptoNudge .9s ease; }
+@keyframes aptoNudge { 0%,100% { transform: none; } 30% { transform: translateY(-5px); } 60% { transform: translateY(1px); } }
+.apto-hint { display: flex; align-items: center; justify-content: center; gap: 8px; margin: -12px 0 22px; font-size: .9rem; font-weight: 600; color: var(--violet); }
+.apto-hint svg { width: 22px; height: 22px; animation: aptoTap 1.6s ease-in-out infinite; }
+@keyframes aptoTap { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px) rotate(-8deg); } }
+.apto.is-touched .apto-hint { opacity: 0; height: 0; margin: 0; overflow: hidden; transition: opacity .3s; }
+.apto.is-touched .apto-tab::before { animation: none; display: none; }
+@media (max-width: 860px) { .apto-ic { width: 22px; height: 22px; } .apto-tab:not(.is-on)::before { top: 6px; right: 6px; width: 8px; height: 8px; } }
+@media (prefers-reduced-motion: reduce) { .apto-tab::before, .apto-hint svg, .apto.is-auto .apto-tab.is-on::after, .apto-tabs.is-nudge .apto-tab { animation: none !important; } }
