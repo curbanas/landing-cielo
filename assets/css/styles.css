@@ -1000,10 +1000,10 @@ a.zl-hit:focus-visible span { opacity: 1; transform: none; }
 
 /* Respaldo por categoría: mientras una zona no tenga su ícono propio,
    lleva el genérico de su categoría. */
-.zcat-divertido .zcat-zones li::before { background-image: url("../img/icono-divertido.png?v=20261210h"); }
-.zcat-privado   .zcat-zones li::before { background-image: url("../img/icono-privado.png?v=20261210h"); }
-.zcat-organico  .zcat-zones li::before { background-image: url("../img/icono-organico.png?v=20261210h"); }
-.zcat-social    .zcat-zones li::before { background-image: url("../img/icono-social.png?v=20261210h"); }
+.zcat-divertido .zcat-zones li::before { background-image: url("../img/icono-divertido.png?v=20261210j"); }
+.zcat-privado   .zcat-zones li::before { background-image: url("../img/icono-privado.png?v=20261210j"); }
+.zcat-organico  .zcat-zones li::before { background-image: url("../img/icono-organico.png?v=20261210j"); }
+.zcat-social    .zcat-zones li::before { background-image: url("../img/icono-social.png?v=20261210j"); }
 
 /* Ícono propio de cada zona. Va con clase y no con custom property en el
    atributo style: definida así, la url() no resolvía la ruta y el fondo
@@ -1026,26 +1026,26 @@ a.zl-hit:focus-visible span { opacity: 1; transform: none; }
 }
 .zcat-grupo:last-of-type { margin-bottom: clamp(24px, 3.5vh, 34px); }
 
-.zcat-zones li.zi-piscina-vip::before  { background-image: url("../img/icono-piscina-vip.png?v=20261210h"); }
-.zcat-zones li.zi-jacuzzi-vip::before  { background-image: url("../img/icono-jacuzzi-vip.png?v=20261210h"); }
-.zcat-zones li.zi-pilates::before      { background-image: url("../img/icono-pilates.png?v=20261210h"); }
-.zcat-zones li.zi-yoga::before         { background-image: url("../img/icono-yoga.png?v=20261210h"); }
-.zcat-zones li.zi-trx::before          { background-image: url("../img/icono-trx.png?v=20261210h"); }
-.zcat-zones li.zi-gym::before          { background-image: url("../img/icono-gym.png?v=20261210h"); }
-.zcat-zones li.zi-muro-escalar::before { background-image: url("../img/icono-muro-escalar.png?v=20261210h"); }
-.zcat-zones li.zi-parque-infantil::before     { background-image: url("../img/icono-parque-infantil.png?v=20261210h"); }
-.zcat-zones li.zi-cancha-multiple::before     { background-image: url("../img/icono-cancha-multiple.png?v=20261210h"); }
-.zcat-zones li.zi-cancha-sintetica::before    { background-image: url("../img/icono-cancha-sintetica.png?v=20261210h"); }
-.zcat-zones li.zi-voley-playa::before         { background-image: url("../img/icono-voley-playa.png?v=20261210h"); }
-.zcat-zones li.zi-salon-multifuncional::before{ background-image: url("../img/icono-salon-multifuncional.png?v=20261210h"); }
-.zcat-zones li.zi-auditorio::before           { background-image: url("../img/icono-auditorio.png?v=20261210h"); }
-.zcat-zones li.zi-coworking::before           { background-image: url("../img/icono-coworking.png?v=20261210h"); }
-.zcat-zones li.zi-conectividad::before        { background-image: url("../img/icono-conectividad.png?v=20261210h"); }
-.zcat-zones li.zi-lobby::before               { background-image: url("../img/icono-lobby.png?v=20261210h"); }
-.zcat-zones li.zi-isla-lectura::before        { background-image: url("../img/icono-isla-lectura.png?v=20261210h"); }
-.zcat-zones li.zi-bbq::before                 { background-image: url("../img/icono-bbq.png?v=20261210h"); }
-.zcat-zones li.zi-teppanyaki::before          { background-image: url("../img/icono-teppanyaki.png?v=20261210h"); }
-.zcat-zones li.zi-ahumadores::before          { background-image: url("../img/icono-ahumadores.png?v=20261210h"); }
+.zcat-zones li.zi-piscina-vip::before  { background-image: url("../img/icono-piscina-vip.png?v=20261210j"); }
+.zcat-zones li.zi-jacuzzi-vip::before  { background-image: url("../img/icono-jacuzzi-vip.png?v=20261210j"); }
+.zcat-zones li.zi-pilates::before      { background-image: url("../img/icono-pilates.png?v=20261210j"); }
+.zcat-zones li.zi-yoga::before         { background-image: url("../img/icono-yoga.png?v=20261210j"); }
+.zcat-zones li.zi-trx::before          { background-image: url("../img/icono-trx.png?v=20261210j"); }
+.zcat-zones li.zi-gym::before          { background-image: url("../img/icono-gym.png?v=20261210j"); }
+.zcat-zones li.zi-muro-escalar::before { background-image: url("../img/icono-muro-escalar.png?v=20261210j"); }
+.zcat-zones li.zi-parque-infantil::before     { background-image: url("../img/icono-parque-infantil.png?v=20261210j"); }
+.zcat-zones li.zi-cancha-multiple::before     { background-image: url("../img/icono-cancha-multiple.png?v=20261210j"); }
+.zcat-zones li.zi-cancha-sintetica::before    { background-image: url("../img/icono-cancha-sintetica.png?v=20261210j"); }
+.zcat-zones li.zi-voley-playa::before         { background-image: url("../img/icono-voley-playa.png?v=20261210j"); }
+.zcat-zones li.zi-salon-multifuncional::before{ background-image: url("../img/icono-salon-multifuncional.png?v=20261210j"); }
+.zcat-zones li.zi-auditorio::before           { background-image: url("../img/icono-auditorio.png?v=20261210j"); }
+.zcat-zones li.zi-coworking::before           { background-image: url("../img/icono-coworking.png?v=20261210j"); }
+.zcat-zones li.zi-conectividad::before        { background-image: url("../img/icono-conectividad.png?v=20261210j"); }
+.zcat-zones li.zi-lobby::before               { background-image: url("../img/icono-lobby.png?v=20261210j"); }
+.zcat-zones li.zi-isla-lectura::before        { background-image: url("../img/icono-isla-lectura.png?v=20261210j"); }
+.zcat-zones li.zi-bbq::before                 { background-image: url("../img/icono-bbq.png?v=20261210j"); }
+.zcat-zones li.zi-teppanyaki::before          { background-image: url("../img/icono-teppanyaki.png?v=20261210j"); }
+.zcat-zones li.zi-ahumadores::before          { background-image: url("../img/icono-ahumadores.png?v=20261210j"); }
 
 .zcat-media figure {
   margin: 0;
@@ -4160,3 +4160,89 @@ mark {
     text-shadow: 0 2px 22px rgba(10,16,30,.75), 0 1px 4px rgba(10,16,30,.6);
   }
 }
+
+/* ===================== PÁGINA MÁS CORTA (10 dic) ===================== */
+/* Plan de pagos compacto: los 4 pasos lado a lado (2 × 2 en tableta,
+   deslizables en celular), sin el efecto de cartas apiladas al bajar. */
+.deck-section { padding-top: clamp(56px, 8vh, 96px); padding-bottom: clamp(56px, 8vh, 96px); }
+.deck-head { margin-bottom: clamp(26px, 4vh, 40px); }
+.deck { display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
+.deck-slot { position: static !important; top: auto !important; }
+.deck-card {
+  display: flex !important; flex-direction: column; height: 100%;
+  grid-template-columns: none !important; align-items: stretch;
+  transform: none !important; will-change: auto;
+}
+.deck-card::after { display: none !important; }
+.deck-media { order: -1; align-self: auto; flex: 0 0 auto; }
+.deck-media img { height: auto !important; aspect-ratio: 16 / 10 !important; }
+.deck-media-logo { padding: 22px; aspect-ratio: 16 / 10; }
+.deck-media-logo img { max-width: 70%; aspect-ratio: auto !important; }
+.deck-copy { padding: 20px 20px 24px; gap: 10px; justify-content: flex-start; flex: 1 1 auto; }
+.deck-copy h3 { font-size: clamp(1.1rem, 1.5vw, 1.35rem); max-width: none; }
+.deck-copy p { font-size: .95rem; }
+.deck-copy .btn { margin-top: auto; }
+@media (max-width: 1100px) { .deck { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 860px) {
+  .deck {
+    display: flex !important; overflow-x: auto; scroll-snap-type: x mandatory;
+    margin-inline: calc(-1 * var(--pad-x)); padding: 4px var(--pad-x) 18px;
+    scroll-padding-inline: var(--pad-x); scrollbar-width: none;
+  }
+  .deck::-webkit-scrollbar { display: none; }
+  .deck-slot { flex: 0 0 82%; scroll-snap-align: start; }
+}
+
+/* Áreas en carrusel: las tarjetas se pasan de lado (3 a la vista en
+   computador, 2 en tableta, 1 en celular), con flechas y contador. */
+.typo-nav {
+  display: flex; align-items: center; justify-content: flex-end; gap: 10px;
+  max-width: 1240px; margin: 0 auto 14px;
+}
+.typo-count { font-weight: 700; color: var(--ink); font-size: .92rem; margin-right: auto; }
+.typo-hint { display: none; font-size: .86rem; font-weight: 600; color: var(--violet); margin-right: auto; }
+.typo-arrow {
+  width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(32,48,80,.18);
+  background: #fff; color: var(--ink); font-size: 1.15rem; font-weight: 700; cursor: pointer;
+  box-shadow: 0 6px 16px rgba(22,35,60,.1); transition: background .2s, color .2s, opacity .2s;
+}
+.typo-arrow:hover:not(:disabled) { background: var(--ink); color: #fff; }
+.typo-arrow:disabled { opacity: .35; cursor: default; }
+.typology-list {
+  display: flex !important; flex-flow: row nowrap !important; justify-content: flex-start !important;
+  gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  max-width: 1240px; margin: 0 auto; padding: 6px 4px 22px;
+  scrollbar-width: none;
+}
+.typology-list::-webkit-scrollbar { display: none; }
+.typology-list > .typology-card { flex: 0 0 calc((100% - 40px) / 3) !important; max-width: none !important; scroll-snap-align: start; }
+@media (max-width: 1100px) { .typology-list > .typology-card { flex-basis: calc((100% - 20px) / 2) !important; } }
+@media (max-width: 860px) {
+  .typo-count { margin-right: 0; }
+  .typo-hint { display: inline; }
+  .typo-arrow { width: 40px; height: 40px; }
+  .typology-list { margin-inline: calc(-1 * var(--pad-x)); padding: 6px var(--pad-x) 22px; scroll-padding-inline: var(--pad-x); max-width: none; }
+  .typology-list > .typology-card { flex-basis: 82% !important; }
+  .typology-card .typology-media { max-width: 260px; margin-inline: auto; }
+}
+
+/* Agenda única: un solo bloque con calendario o formulario */
+.anchor-alias { position: relative; top: -90px; display: block; height: 0; }
+.schedule-one { text-align: center; }
+.sched-switch {
+  display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 4px;
+  margin: 6px auto 26px; padding: 5px; border-radius: 999px; background: rgba(255,255,255,.1);
+}
+.sched-btn {
+  border: 0; cursor: pointer; font: inherit; font-weight: 600; font-size: .95rem;
+  padding: 11px 22px; border-radius: 999px; background: transparent; color: #fff;
+  transition: background .25s ease, color .25s ease;
+}
+.sched-btn.is-on { background: #fff; color: var(--ink); }
+.schedule-one .visit-embed, .schedule-one .schedule-embed { text-align: left; max-width: 980px; margin-inline: auto; }
+.schedule-one [hidden] { display: none !important; }
+@media (max-width: 860px) { .deck { flex-direction: row !important; flex-wrap: nowrap !important; } .deck-slot { min-width: 0; } }
+/* número decorativo del paso: pequeño y arriba a la derecha, sin tapar el título */
+.deck-copy { position: relative; padding-top: 20px !important; }
+.deck-copy::before { top: 14px !important; right: 18px !important; font-size: 2.2rem !important; opacity: .5; }
+.deck-copy h3 { padding-right: 0; }

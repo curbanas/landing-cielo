@@ -361,7 +361,8 @@ if (!reduceMotion) {
     });
 
     // deck: la card se escala/oscurece según cuánto la cubre la siguiente
-    deckSlots.forEach((slot, i) => {
+    // (plan de pagos compacto: ya no hay cartas apiladas, no se calcula)
+    if (false) deckSlots.forEach((slot, i) => {
       const card = slot.querySelector(".deck-card");
       if (!card) return;
       const next = deckSlots[i + 1];
@@ -657,4 +658,46 @@ form?.querySelectorAll("input, select").forEach((field) => {
       ticking = false;
     });
   }, { passive: true });
+})();
+
+/* ---- Áreas en carrusel: flechas y contador "1–3 de 11" */
+(() => {
+  const list = document.querySelector(".typology-list");
+  const count = document.querySelector(".typo-count");
+  const arrows = [...document.querySelectorAll(".typo-arrow")];
+  if (!list) return;
+  const cards = [...list.querySelectorAll(".typology-card")];
+  const perView = () => {
+    const w = cards[0]?.getBoundingClientRect().width || 1;
+    return Math.max(1, Math.round(list.clientWidth / (w + 20)));
+  };
+  const first = () => {
+    const x = list.scrollLeft + 10;
+    let i = 0;
+    cards.forEach((c, k) => { if (c.offsetLeft - cards[0].offsetLeft <= x) i = k; });
+    return i;
+  };
+  const upd = () => {
+    const i = first(), n = perView(), last = Math.min(cards.length, i + n);
+    if (count) count.textContent = n > 1 ? `${i + 1}–${last} de ${cards.length}` : `${i + 1} de ${cards.length}`;
+    if (arrows[0]) arrows[0].disabled = list.scrollLeft <= 4;
+    if (arrows[1]) arrows[1].disabled = list.scrollLeft + list.clientWidth >= list.scrollWidth - 4;
+  };
+  arrows.forEach((b) => b.addEventListener("click", () => {
+    const step = (cards[0].getBoundingClientRect().width + 20) * perView();
+    list.scrollBy({ left: step * Number(b.dataset.dir), behavior: reduceMotion ? "auto" : "smooth" });
+  }));
+  list.addEventListener("scroll", () => requestAnimationFrame(upd), { passive: true });
+  window.addEventListener("resize", upd);
+  upd();
+})();
+
+/* ---- agenda única: calendario o formulario */
+(() => {
+  const btns = [...document.querySelectorAll("[data-sched]")];
+  const panels = [...document.querySelectorAll("[data-sched-panel]")];
+  btns.forEach((b) => b.addEventListener("click", () => {
+    btns.forEach((x) => { const on = x === b; x.classList.toggle("is-on", on); x.setAttribute("aria-selected", String(on)); });
+    panels.forEach((p) => { p.hidden = p.dataset.schedPanel !== b.dataset.sched; });
+  }));
 })();
