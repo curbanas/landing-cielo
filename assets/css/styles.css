@@ -4284,3 +4284,29 @@ mark {
 .tc-360:hover { filter: brightness(1.08); }
 .tc-360-badge { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; border: 2px solid rgba(255,255,255,.85); font-size: .72rem; flex: none; }
 @media (prefers-reduced-motion: reduce) { .tc-360 { animation: none; } }
+
+/* ===== WhatsApp flotante más grande y con movimiento (10 dic) ===== */
+.float-wa { padding: 10px 20px 10px 10px !important; gap: 12px; border-radius: 999px !important; animation: waNudge 5s ease-in-out 2s infinite; }
+.float-wa .wa-ic { position: relative; display: grid !important; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--wa); flex: none; }
+.float-wa .wa-ic svg { color: #fff; width: 32px; height: 32px; }
+.float-wa .wa-ic::before, .float-wa .wa-ic::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 3px solid var(--wa); animation: waRing 2s ease-out infinite; pointer-events: none; }
+.float-wa .wa-ic::after { animation-delay: 1s; }
+.float-wa .wa-dot { position: absolute; top: -3px; right: -3px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 999px; background: #e8402a; color: #fff; font: 800 .7rem/20px inherit; font-style: normal; text-align: center; border: 2px solid #fff; box-sizing: border-box; display: block !important; }
+.float-wa .wa-txt { font-size: .85rem; }
+.float-wa .wa-txt strong { font-size: 1rem; }
+.float-wa:hover { animation-play-state: paused; }
+@keyframes waRing { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(1.75); opacity: 0; } }
+@keyframes waNudge {
+  0%, 82%, 100% { transform: translateY(0) rotate(0); }
+  85% { transform: translateY(-6px) rotate(-6deg); }
+  88% { transform: translateY(-6px) rotate(6deg); }
+  91% { transform: translateY(-6px) rotate(-4deg); }
+  94% { transform: translateY(0) rotate(0); }
+}
+@media (max-width: 900px) {
+  .float-wa { padding: 0 !important; background: transparent !important; box-shadow: none !important; right: 16px; bottom: 18px; }
+  .float-wa .wa-txt { display: none !important; }
+  .float-wa .wa-ic { width: 64px; height: 64px; box-shadow: 0 12px 28px -8px rgba(0,0,0,.45); }
+  .float-wa .wa-ic svg { width: 36px; height: 36px; }
+}
+@media (prefers-reduced-motion: reduce) { .float-wa, .float-wa .wa-ic::before, .float-wa .wa-ic::after { animation: none; } }
