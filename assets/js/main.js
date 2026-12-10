@@ -701,3 +701,24 @@ form?.querySelectorAll("input, select").forEach((field) => {
     panels.forEach((p) => { p.hidden = p.dataset.schedPanel !== b.dataset.sched; });
   }));
 })();
+
+/* ---------------------------------------------- menú: sección activa
+   Resalta en la cápsula del menú la sección que se está viendo. */
+(() => {
+  const links = [...document.querySelectorAll('.nav-links > a[href^="#"], .nav-links .nav-drop-trigger')];
+  const map = new Map();
+  links.forEach((a) => {
+    const id = a.getAttribute("href").slice(1);
+    const el = document.getElementById(id === "visita" ? "agenda" : id);
+    if (el) map.set(el, a);
+  });
+  if (!map.size || !("IntersectionObserver" in window)) return;
+  const seen = new Map();
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => seen.set(e.target, e.isIntersecting));
+    let pick = null;
+    map.forEach((a, el) => { if (seen.get(el)) pick = pick || a; });
+    links.forEach((a) => a.classList.toggle("is-active", a === pick));
+  }, { rootMargin: "-45% 0px -50% 0px" });
+  map.forEach((a, el) => io.observe(el));
+})();
