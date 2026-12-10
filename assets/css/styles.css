@@ -4643,3 +4643,11 @@ mark {
   .zones-tabs .zviewer-fig img { aspect-ratio: 16 / 9 !important; max-height: 62vh; width: 100%; object-fit: cover; }
   .zones-tabs .zpanel-det.is-active { align-items: center; }
 }
+
+/* ===== Gym + TRX: una sola ficha con dos íconos y marcas sobre la imagen (10 dic) ===== */
+.zduo-ics { display: flex; justify-content: center; }
+.zduo-ics img + img { margin-left: -16px; }
+.zdet-duo .zdet-item small { display: block; font-size: .72rem; font-weight: 600; color: var(--violet); margin-top: -2px; }
+.zpin { position: absolute; left: var(--x); top: var(--y); z-index: 2; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px 6px 8px; border-radius: 999px; background: rgba(255,255,255,.94); color: var(--ink); font-size: .78rem; font-weight: 800; white-space: nowrap; box-shadow: 0 8px 20px -8px rgba(0,0,0,.6); pointer-events: none; }
+.zpin i { width: 10px; height: 10px; border-radius: 50%; background: #e8692a; animation: aptoDot 1.8s ease-out infinite; }
+@media (max-width: 1020px) { .zpin { left: var(--xm, var(--x)); font-size: .68rem; padding: 4px 9px 4px 6px; } }
