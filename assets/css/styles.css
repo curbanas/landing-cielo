@@ -4246,3 +4246,41 @@ mark {
 .deck-copy { position: relative; padding-top: 20px !important; }
 .deck-copy::before { top: 14px !important; right: 18px !important; font-size: 2.2rem !important; opacity: .5; }
 .deck-copy h3 { padding-right: 0; }
+
+/* ===== Recorrido 360° destacado (10 dic) ===== */
+.spot360 { max-width: 1100px; margin: 0 auto 34px; padding: 0 20px; }
+.spot360-lead { text-align: center; margin: 0 0 16px; color: var(--ink); font-size: 1rem; }
+.spot360-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.spot360-card { position: relative; display: block; aspect-ratio: 16/9; border-radius: 22px; overflow: hidden; text-decoration: none; color: #fff; box-shadow: 0 18px 40px -18px rgba(14,23,41,.55); isolation: isolate; }
+.spot360-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 6s ease; z-index: -2; }
+.spot360-card::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(14,23,41,.05) 30%, rgba(14,23,41,.78)); }
+.spot360-card:hover img { transform: scale(1.08); }
+.spot360-badge { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-62%); width: 86px; height: 86px; display: grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,.18); border: 2px solid rgba(255,255,255,.85); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); font-weight: 800; font-size: 1.35rem; letter-spacing: .02em; animation: pulse360 2.4s ease-out infinite; }
+.spot360-txt { position: absolute; left: 22px; right: 22px; bottom: 18px; display: grid; gap: 2px; }
+.spot360-txt small { font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; opacity: .85; }
+.spot360-txt b { font-size: 1.3rem; }
+.spot360-txt em { font-style: normal; font-weight: 700; font-size: .92rem; color: #ffd2b3; }
+@keyframes pulse360 { 0% { box-shadow: 0 0 0 0 rgba(255,255,255,.55); } 70% { box-shadow: 0 0 0 22px rgba(255,255,255,0); } 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0); } }
+@media (prefers-reduced-motion: reduce) { .spot360-badge { animation: none; } .spot360-card img { transition: none; } }
+@media (max-width: 700px) {
+  .spot360-grid { grid-template-columns: 1fr; gap: 12px; }
+  .spot360-badge { width: 70px; height: 70px; font-size: 1.1rem; }
+  .spot360-txt b { font-size: 1.1rem; }
+}
+.cmp-360 { display: inline-flex !important; align-items: center; gap: 6px; padding: 8px 14px !important; border-radius: 999px; background: linear-gradient(135deg, #e8692a, #6b5da5) !important; color: #fff !important; font-size: .78rem; font-weight: 800; letter-spacing: .04em; text-transform: none; white-space: nowrap; box-shadow: 0 6px 16px -6px rgba(232,105,42,.7); animation: pulse360o 2.4s ease-out infinite; }
+.cmp-360:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.cmp-360 .i360 { width: 18px; height: 18px; flex: none; }
+@keyframes pulse360o { 0% { box-shadow: 0 0 0 0 rgba(232,105,42,.5); } 70% { box-shadow: 0 0 0 10px rgba(232,105,42,0); } 100% { box-shadow: 0 0 0 0 rgba(232,105,42,0); } }
+@media (prefers-reduced-motion: reduce) { .cmp-360 { animation: none; } }
+.compare-table tr.is-360 td:has(.cmp-360) { background: rgba(232,105,42,.08) !important; }
+.th360 { color: #c4561f; font-weight: 800; }
+.cmp-360 { padding: 7px 11px !important; gap: 5px; font-size: .8rem; }
+.cmp-360 .i360 { width: 16px; height: 16px; }
+@media (max-width: 700px) {
+  .spot360-card { aspect-ratio: 16/10; }
+  .spot360-badge { top: 14px; right: 14px; left: auto; transform: none; width: 60px; height: 60px; font-size: 1rem; }
+}
+.tc-360 { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 14px; padding: 11px 14px; border-radius: 14px; background: linear-gradient(135deg, #e8692a, #6b5da5); color: #fff; font-weight: 800; font-size: .88rem; text-decoration: none; box-shadow: 0 10px 22px -10px rgba(232,105,42,.8); animation: pulse360o 2.4s ease-out infinite; }
+.tc-360:hover { filter: brightness(1.08); }
+.tc-360-badge { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; border: 2px solid rgba(255,255,255,.85); font-size: .72rem; flex: none; }
+@media (prefers-reduced-motion: reduce) { .tc-360 { animation: none; } }
