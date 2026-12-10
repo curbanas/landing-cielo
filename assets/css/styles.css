@@ -1000,10 +1000,10 @@ a.zl-hit:focus-visible span { opacity: 1; transform: none; }
 
 /* Respaldo por categoría: mientras una zona no tenga su ícono propio,
    lleva el genérico de su categoría. */
-.zcat-divertido .zcat-zones li::before { background-image: url("../img/icono-divertido.png?v=20261210d"); }
-.zcat-privado   .zcat-zones li::before { background-image: url("../img/icono-privado.png?v=20261210d"); }
-.zcat-organico  .zcat-zones li::before { background-image: url("../img/icono-organico.png?v=20261210d"); }
-.zcat-social    .zcat-zones li::before { background-image: url("../img/icono-social.png?v=20261210d"); }
+.zcat-divertido .zcat-zones li::before { background-image: url("../img/icono-divertido.png?v=20261210e"); }
+.zcat-privado   .zcat-zones li::before { background-image: url("../img/icono-privado.png?v=20261210e"); }
+.zcat-organico  .zcat-zones li::before { background-image: url("../img/icono-organico.png?v=20261210e"); }
+.zcat-social    .zcat-zones li::before { background-image: url("../img/icono-social.png?v=20261210e"); }
 
 /* Ícono propio de cada zona. Va con clase y no con custom property en el
    atributo style: definida así, la url() no resolvía la ruta y el fondo
@@ -1026,26 +1026,26 @@ a.zl-hit:focus-visible span { opacity: 1; transform: none; }
 }
 .zcat-grupo:last-of-type { margin-bottom: clamp(24px, 3.5vh, 34px); }
 
-.zcat-zones li.zi-piscina-vip::before  { background-image: url("../img/icono-piscina-vip.png?v=20261210d"); }
-.zcat-zones li.zi-jacuzzi-vip::before  { background-image: url("../img/icono-jacuzzi-vip.png?v=20261210d"); }
-.zcat-zones li.zi-pilates::before      { background-image: url("../img/icono-pilates.png?v=20261210d"); }
-.zcat-zones li.zi-yoga::before         { background-image: url("../img/icono-yoga.png?v=20261210d"); }
-.zcat-zones li.zi-trx::before          { background-image: url("../img/icono-trx.png?v=20261210d"); }
-.zcat-zones li.zi-gym::before          { background-image: url("../img/icono-gym.png?v=20261210d"); }
-.zcat-zones li.zi-muro-escalar::before { background-image: url("../img/icono-muro-escalar.png?v=20261210d"); }
-.zcat-zones li.zi-parque-infantil::before     { background-image: url("../img/icono-parque-infantil.png?v=20261210d"); }
-.zcat-zones li.zi-cancha-multiple::before     { background-image: url("../img/icono-cancha-multiple.png?v=20261210d"); }
-.zcat-zones li.zi-cancha-sintetica::before    { background-image: url("../img/icono-cancha-sintetica.png?v=20261210d"); }
-.zcat-zones li.zi-voley-playa::before         { background-image: url("../img/icono-voley-playa.png?v=20261210d"); }
-.zcat-zones li.zi-salon-multifuncional::before{ background-image: url("../img/icono-salon-multifuncional.png?v=20261210d"); }
-.zcat-zones li.zi-auditorio::before           { background-image: url("../img/icono-auditorio.png?v=20261210d"); }
-.zcat-zones li.zi-coworking::before           { background-image: url("../img/icono-coworking.png?v=20261210d"); }
-.zcat-zones li.zi-conectividad::before        { background-image: url("../img/icono-conectividad.png?v=20261210d"); }
-.zcat-zones li.zi-lobby::before               { background-image: url("../img/icono-lobby.png?v=20261210d"); }
-.zcat-zones li.zi-isla-lectura::before        { background-image: url("../img/icono-isla-lectura.png?v=20261210d"); }
-.zcat-zones li.zi-bbq::before                 { background-image: url("../img/icono-bbq.png?v=20261210d"); }
-.zcat-zones li.zi-teppanyaki::before          { background-image: url("../img/icono-teppanyaki.png?v=20261210d"); }
-.zcat-zones li.zi-ahumadores::before          { background-image: url("../img/icono-ahumadores.png?v=20261210d"); }
+.zcat-zones li.zi-piscina-vip::before  { background-image: url("../img/icono-piscina-vip.png?v=20261210e"); }
+.zcat-zones li.zi-jacuzzi-vip::before  { background-image: url("../img/icono-jacuzzi-vip.png?v=20261210e"); }
+.zcat-zones li.zi-pilates::before      { background-image: url("../img/icono-pilates.png?v=20261210e"); }
+.zcat-zones li.zi-yoga::before         { background-image: url("../img/icono-yoga.png?v=20261210e"); }
+.zcat-zones li.zi-trx::before          { background-image: url("../img/icono-trx.png?v=20261210e"); }
+.zcat-zones li.zi-gym::before          { background-image: url("../img/icono-gym.png?v=20261210e"); }
+.zcat-zones li.zi-muro-escalar::before { background-image: url("../img/icono-muro-escalar.png?v=20261210e"); }
+.zcat-zones li.zi-parque-infantil::before     { background-image: url("../img/icono-parque-infantil.png?v=20261210e"); }
+.zcat-zones li.zi-cancha-multiple::before     { background-image: url("../img/icono-cancha-multiple.png?v=20261210e"); }
+.zcat-zones li.zi-cancha-sintetica::before    { background-image: url("../img/icono-cancha-sintetica.png?v=20261210e"); }
+.zcat-zones li.zi-voley-playa::before         { background-image: url("../img/icono-voley-playa.png?v=20261210e"); }
+.zcat-zones li.zi-salon-multifuncional::before{ background-image: url("../img/icono-salon-multifuncional.png?v=20261210e"); }
+.zcat-zones li.zi-auditorio::before           { background-image: url("../img/icono-auditorio.png?v=20261210e"); }
+.zcat-zones li.zi-coworking::before           { background-image: url("../img/icono-coworking.png?v=20261210e"); }
+.zcat-zones li.zi-conectividad::before        { background-image: url("../img/icono-conectividad.png?v=20261210e"); }
+.zcat-zones li.zi-lobby::before               { background-image: url("../img/icono-lobby.png?v=20261210e"); }
+.zcat-zones li.zi-isla-lectura::before        { background-image: url("../img/icono-isla-lectura.png?v=20261210e"); }
+.zcat-zones li.zi-bbq::before                 { background-image: url("../img/icono-bbq.png?v=20261210e"); }
+.zcat-zones li.zi-teppanyaki::before          { background-image: url("../img/icono-teppanyaki.png?v=20261210e"); }
+.zcat-zones li.zi-ahumadores::before          { background-image: url("../img/icono-ahumadores.png?v=20261210e"); }
 
 .zcat-media figure {
   margin: 0;
@@ -4144,42 +4144,19 @@ mark {
   }
 }
 
-/* ---- portada en computador: texto en su propio panel a la izquierda y
-   el render completo a la derecha, sin recorte ni sombra encima */
+/* ---- portada en computador: el render nuevo (4:3) se ve completo.
+   La portada toma su proporción exacta (alto = 75 % del ancho), así no
+   se recorta nada; en lugar de la sombra gris lateral va un velo suave
+   solo detrás del texto. */
 @media (min-width: 861px) {
-  .hero2 {
-    height: auto; display: grid;
-    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
-    align-items: stretch;
+  .hero2 { height: 75vw; max-height: none; }
+  .hero2-img { object-fit: cover; object-position: center; filter: none; }
+  .hero2-shade {
     background:
-      radial-gradient(60% 80% at 0% 0%, rgba(133,169,224,.18) 0%, rgba(133,169,224,0) 70%),
-      linear-gradient(160deg, #16233c 0%, #1f2c52 60%, #2b2f5c 100%);
+      radial-gradient(48% 62% at 18% 46%, rgba(14,23,41,.55) 0%, rgba(14,23,41,.32) 45%, rgba(14,23,41,0) 75%);
   }
-  .hero2-img {
-    position: static; grid-column: 2; grid-row: 1;
-    width: 100%; height: 100%; min-height: 100%;
-    aspect-ratio: 1448 / 1086; object-fit: cover; object-position: center;
-    filter: none;
+  .hero2-inner { height: min(100%, calc(100vh - var(--topbar-h) - var(--nav-h))); }
+  .hero2 .hero-title, .hero2 .hero-sub, .hero2-kicker, .hero2-keys strong, .hero2-keys span, .hero2 .hero-toggle-btn {
+    text-shadow: 0 2px 22px rgba(10,16,30,.75), 0 1px 4px rgba(10,16,30,.6);
   }
-  .hero2-shade { display: none; }
-  .hero2-inner {
-    position: static; grid-column: 1; grid-row: 1;
-    width: auto; height: auto;
-    padding: clamp(28px, 4vw, 56px) clamp(24px, 3.4vw, 56px) clamp(28px, 4vw, 56px) var(--pad-x);
-  }
-  .hero2-logo .cielo-lockup { width: clamp(170px, 15vw, 250px); }
-  .hero2 .hero-title { font-size: clamp(2.1rem, 3.5vw, 3.5rem); }
-  .hero2 .hero-sub { font-size: clamp(.95rem, 1.15vw, 1.15rem); }
-  .hero2-keys strong { font-size: clamp(1.6rem, 2.6vw, 2.6rem); }
-  .hero2 .hero-title, .hero2 .hero-sub, .hero2-keys strong, .hero2-keys span { text-shadow: none; }
-}
-@media (min-width: 861px) {
-  /* el render siempre completo: si el texto es más alto, la imagen queda
-     centrada en su columna sobre el mismo azul del panel */
-  .hero2-img { height: auto; min-height: 0; align-self: center; object-fit: contain; }
-}
-@media (min-width: 861px) {
-  .hero2-keys { display: flex; flex-direction: column; gap: 14px; }
-  .hero2-keys li, .hero2-keys li + li { border-left: 0 !important; padding-left: 0 !important; margin-left: 0 !important; }
-  .hero2-keys li + li { padding-top: 14px !important; border-top: 1px solid rgba(255,255,255,.14); }
 }
