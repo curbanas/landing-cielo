@@ -213,6 +213,7 @@
   padding: 18px 20px !important; border: 0 !important; border-radius: 18px;
   background: linear-gradient(135deg, #2b4274 0%, var(--ink) 70%); box-shadow: 0 16px 30px -20px rgba(14, 23, 41, 0.7);
 }
+.hero2 .hero2-keys li { justify-content: center; }
 .hero2 .hero2-keys strong { color: #fff !important; font-size: clamp(1.9rem, 3.1vw, 3.1rem) !important; }
 .hero2 .hero2-keys strong small { color: var(--lilac) !important; font-size: 0.34em !important; }
 .hero2 .hero2-keys span { color: #e3dcf3 !important; font-size: 0.7rem !important; letter-spacing: 0.06em !important; }
