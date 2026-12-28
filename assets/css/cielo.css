@@ -151,3 +151,57 @@
   .footer-grid a { overflow-wrap: anywhere; }
   .sched-switch { border-radius: 26px !important; }
 }
+
+/* ---------- zonas sociales, sin sobrecarga: pestañas de color liso (sin
+   foto) y la lista de zonas al lado de la imagen, no encima. */
+#ztab-divertido { --tc: var(--ink); --tt: #fff; }
+#ztab-privado { --tc: var(--lilac); --tt: var(--ink); }
+#ztab-organico { --tc: var(--sky); --tt: var(--ink); }
+#ztab-social { --tc: var(--violet); --tt: #fff; }
+.ztab {
+  height: auto !important; min-height: 84px; padding: 14px 18px !important; border-radius: 20px !important;
+  grid-template-rows: auto auto !important; align-items: center !important; row-gap: 0;
+  background: #fff !important; color: var(--ink) !important; box-shadow: none !important; transform: none !important; opacity: 1 !important;
+  transition: background-color 0.25s, color 0.25s;
+}
+.ztab::before, .ztab::after { content: none !important; }
+.ztab img { grid-row: 1 / span 2 !important; width: 48px !important; box-shadow: none !important; }
+.ztab span { grid-row: 1 !important; align-self: end !important; color: inherit !important; }
+.ztab small { grid-row: 2 !important; align-self: start; color: inherit !important; opacity: 0.8; }
+.ztab:hover { background: var(--lilac-soft) !important; }
+.ztab.is-active { background: var(--tc) !important; color: var(--tt) !important; }
+.ztab.is-active img { box-shadow: 0 0 0 2px #fff !important; }
+@media (min-width: 1021px) {
+  .zones-tabs .zpanel-det.is-active {
+    display: grid !important; grid-template-columns: minmax(300px, 0.62fr) 1.5fr !important; column-gap: 0 !important; align-items: stretch !important;
+    background: #fff; border-radius: 26px; overflow: hidden;
+  }
+  .zones-tabs .zpanel-det .zpanel-copy {
+    position: static !important; width: auto !important; max-height: none !important; overflow: visible !important;
+    padding: clamp(24px, 2.6vw, 40px) !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important;
+    background: none !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; color: var(--ink) !important; align-self: center;
+  }
+  .zones-tabs .zpanel-det .zpanel-tag { display: none !important; }
+  .zones-tabs .zpanel-det .zpanel-copy h3 { color: var(--ink) !important; font-size: clamp(1.4rem, 1.9vw, 1.9rem) !important; }
+  .zones-tabs .zpanel-det .zdet { display: grid !important; grid-template-columns: 1fr !important; gap: 4px !important; }
+  .zones-tabs .zpanel-det .zdet-item, .zones-tabs .zpanel-det .zdet-item.is-on {
+    width: 100% !important; padding: 7px 12px 7px 7px !important; background: none !important; border: 0 !important; border-radius: 14px !important;
+    color: var(--ink) !important; font-size: 0.95rem !important;
+  }
+  .zones-tabs .zpanel-det .zdet-item img { width: 36px !important; }
+  .zones-tabs .zpanel-det button.zdet-item.is-on, .zones-tabs .zpanel-det button.zdet-item:hover { background: var(--lilac-soft) !important; }
+  .zones-tabs .zpanel-det .zdet-group { color: var(--violet) !important; border-bottom-color: rgba(32, 48, 80, 0.15) !important; }
+  .zones-tabs .zpanel-det .zpanel-copy .zsub-btn { color: var(--ink) !important; }
+  .zones-tabs .zpanel-det .zpanel-copy .zsub-btn[aria-selected="true"] { color: #fff !important; background: var(--violet) !important; }
+  .zones-tabs .zpanel-det .zviewer-fig { border-radius: 0 !important; box-shadow: none !important; }
+  .zones-tabs .zpanel-det .zviewer-fig img { height: clamp(420px, 56vh, 560px) !important; }
+  .zones-tabs .zpanel-det .zviewer-fig figcaption { text-align: left !important; padding-left: 24px !important; padding-right: 30% !important; font-size: 0.95rem !important; }
+}
+.zones-tabs .zdet[hidden], .zones-tabs .zpanel-det .zdet[hidden] { display: none !important; }
+.zones-tabs .zdet-item, .zones-tabs .zdet-item.is-on, .zones-tabs .zpanel-tag { color: var(--ink) !important; }
+.zones-tabs .zpanel-copy > p { color: #4b4183 !important; }
+.ztabs { scroll-padding-inline: var(--pad-x); }
+@media (min-width: 1021px) {
+  .zones-tabs #zona-organico .zdet { grid-template-columns: 1fr !important; }
+  .zones-tabs .zpanel-det .zsub-btn { padding: 8px 12px !important; font-size: 0.8rem !important; white-space: nowrap; }
+}
