@@ -23,12 +23,38 @@
   color: #fff !important; box-shadow: 0 12px 26px -14px rgba(107, 93, 165, 0.9) !important;
 }
 
-/* ---------- portada: una sola pantalla, velo violeta */
+/* ---------- portada: texto sobre violeta y fachada limpia al lado.
+   Sin velo: ningún texto va encima de la foto, que se ve completa (4:3). */
+.hero2 { background: var(--arcos) 0 0 / 108px 54px, linear-gradient(120deg, #37406f 0%, var(--violet) 62%, #8576c4 100%) !important; }
+.hero2-shade { display: none !important; }
+.hero2 .hero-title, .hero2-keys strong { text-shadow: none !important; }
+.hero2-keys span, .hero2-keys strong small { color: #e3dcf3 !important; }
 @media (min-width: 861px) {
-  .hero2 { height: clamp(600px, calc(100vh - 0px), 75vw) !important; }
-  .hero2-img { object-position: center 28% !important; }
+  .hero2 {
+    height: auto !important; max-height: none !important; min-height: min(calc(100vh - 88px), 740px);
+    display: grid !important; grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr);
+    gap: clamp(28px, 3.6vw, 64px); align-items: center;
+    padding: 32px max(var(--pad-x), calc((100% - 1480px) / 2));
+  }
+  .hero2-img {
+    position: static !important; order: 2; width: 100% !important; height: auto !important;
+    aspect-ratio: 4 / 3 !important; object-fit: cover !important; object-position: center !important;
+    border-radius: 28px; box-shadow: 0 34px 70px -34px rgba(14, 23, 41, 0.75);
+  }
+  .hero2-inner { position: static !important; order: 1; min-width: 0; width: auto !important; height: auto !important; padding: 0 !important; }
+  .hero2 .hero-title { font-size: clamp(2.1rem, 3.7vw, 3.9rem) !important; }
+  .hero2-logo { margin-bottom: 18px !important; }
+  .hero2-logo .cielo-lockup { width: clamp(180px, 17vw, 270px) !important; margin: 0 !important; }
+  .hero2-logo img { width: 100% !important; margin: 0 !important; }
+  .hero2-keys { display: grid !important; grid-template-columns: 1fr 1fr; width: 100%; }
+  .hero2-keys li { padding: 14px 10px 14px 0 !important; }
+  .hero2-keys li + li { padding-left: 20px !important; }
+  .hero2-keys span { font-size: 0.64rem !important; letter-spacing: 0.1em !important; }
+  .hero2-cta { margin-top: 24px !important; }
+  .hero2-cta .btn { padding-inline: 22px !important; }
+  .hero2 .hero-toggle { margin-top: 20px !important; }
+  .hero2-keys strong { font-size: clamp(1.6rem, 2.7vw, 2.8rem) !important; }
 }
-.hero2-shade { background: linear-gradient(90deg, rgba(32, 48, 80, 0.94) 0%, rgba(56, 58, 105, 0.76) 28%, rgba(90, 80, 145, 0.28) 50%, rgba(107, 93, 165, 0) 66%) !important; }
 
 /* ---------- el proyecto: azul cielo */
 .intro.intro-impact { background: var(--arcos) 0 0 / 108px 54px, linear-gradient(120deg, #6f97d8 0%, var(--sky) 45%, var(--sky-soft) 100%); }
