@@ -23,12 +23,19 @@
   color: #fff !important; box-shadow: 0 12px 26px -14px rgba(107, 93, 165, 0.9) !important;
 }
 
-/* ---------- portada: texto sobre violeta y fachada limpia al lado.
+/* ---------- portada: texto sobre azul cielo y fachada limpia al lado.
    Sin velo: ningún texto va encima de la foto, que se ve completa (4:3). */
-.hero2 { background: var(--arcos) 0 0 / 108px 54px, linear-gradient(120deg, #37406f 0%, var(--violet) 62%, #8576c4 100%) !important; }
+.hero2 { background: var(--arcos) 0 0 / 108px 54px, linear-gradient(120deg, var(--sky-tint) 0%, var(--sky-soft) 45%, var(--sky) 100%) !important; }
 .hero2-shade { display: none !important; }
-.hero2 .hero-title, .hero2-keys strong { text-shadow: none !important; }
-.hero2-keys span, .hero2-keys strong small { color: #e3dcf3 !important; }
+.hero2, .hero2 .hero-title, .hero2 .hero-sub, .hero2-keys strong { color: var(--ink) !important; text-shadow: none !important; opacity: 1 !important; }
+.hero2-keys span, .hero2-keys strong small { color: #4b4183 !important; text-shadow: none !important; }
+.hero2-logo img { filter: none !important; }
+.hero2-logo .cielo-sub { color: var(--ink) !important; text-shadow: none !important; font-weight: 700; }
+.hero2-keys, .hero2-keys li { border-color: rgba(32, 48, 80, 0.28) !important; }
+.hero2-cta .btn-light { background: linear-gradient(135deg, #8576c4 0%, var(--violet) 60%, #574a8f 100%) !important; color: #fff !important; }
+.hero2-cta .btn-line { color: var(--ink) !important; border-color: var(--ink) !important; }
+.hero2 .hero-toggle-btn { color: rgba(32, 48, 80, 0.72) !important; text-shadow: none !important; }
+.hero2 .hero-toggle-btn.is-active { color: var(--ink) !important; border-bottom-color: var(--violet) !important; }
 @media (min-width: 861px) {
   .hero2 {
     height: auto !important; max-height: none !important; min-height: min(calc(100vh - 88px), 740px);
@@ -44,7 +51,7 @@
   .hero2-inner { position: static !important; order: 1; min-width: 0; width: auto !important; height: auto !important; padding: 0 !important; }
   .hero2 .hero-title { font-size: clamp(2.1rem, 3.7vw, 3.9rem) !important; }
   .hero2-logo { margin-bottom: 18px !important; }
-  .hero2-logo .cielo-lockup { width: clamp(180px, 17vw, 270px) !important; margin: 0 !important; }
+  .hero2-logo .cielo-lockup { width: clamp(220px, 21vw, 340px) !important; margin: 0 !important; }
   .hero2-logo img { width: 100% !important; margin: 0 !important; }
   .hero2-keys { display: grid !important; grid-template-columns: 1fr 1fr; width: 100%; }
   .hero2-keys li { padding: 14px 10px 14px 0 !important; }
@@ -56,8 +63,8 @@
   .hero2-keys strong { font-size: clamp(1.6rem, 2.7vw, 2.8rem) !important; }
 }
 
-/* ---------- el proyecto: azul cielo */
-.intro.intro-impact { background: var(--arcos) 0 0 / 108px 54px, linear-gradient(120deg, #6f97d8 0%, var(--sky) 45%, var(--sky-soft) 100%); }
+/* ---------- el proyecto: blanco, para descansar tras la portada azul */
+.intro.intro-impact { background: #fff; }
 .intro-impact .intro-kicker, .intro-impact .stat dt { color: var(--ink) !important; }
 .intro-impact .intro-lede { color: var(--ink) !important; }
 .intro-impact .intro-claim { display: flex !important; flex-wrap: wrap; justify-content: center; gap: 12px; }
@@ -66,9 +73,9 @@
   color: #fff !important; background: var(--ink); -webkit-text-fill-color: currentColor;
 }
 .intro-impact .intro-claim .pil-privado { background: var(--lilac); color: var(--ink) !important; }
-.intro-impact .intro-claim .pil-organico { background: #fff; color: #2f5fae !important; }
+.intro-impact .intro-claim .pil-organico { background: var(--sky); color: var(--ink) !important; }
 .intro-impact .intro-claim .pil-social { background: var(--violet); }
-.intro-impact .stats { margin-top: 26px !important; background: #fff; border: 0 !important; border-radius: 24px; padding: 6px 0; box-shadow: var(--shadow-card); }
+.intro-impact .stats { margin-top: 26px !important; background: var(--sky-tint); border: 0 !important; border-radius: 24px; padding: 6px 0; }
 .intro-impact .intro-more[open] .features { background: #fff; border-radius: 24px; padding: clamp(20px, 3vw, 40px); }
 
 /* ---------- tu apartamento: lila claro */
