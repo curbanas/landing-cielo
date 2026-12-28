@@ -202,6 +202,7 @@
 .zones-tabs .zpanel-copy > p { color: #4b4183 !important; }
 .ztabs { scroll-padding-inline: var(--pad-x); }
 @media (min-width: 1021px) {
+  .zones-tabs .zdet-duo .zdet-item > span { white-space: normal; }
   .zones-tabs #zona-organico .zdet { grid-template-columns: 1fr !important; }
   .zones-tabs .zpanel-det .zsub-btn { padding: 8px 12px !important; font-size: 0.8rem !important; white-space: nowrap; }
 }
