@@ -1,0 +1,120 @@
+/* ======================================================================
+   IDENTIDAD CIELO · color por sección y página más corta (28 dic)
+   Se carga después de styles.css. Cada sección lleva un color pleno de la
+   marca: azul cielo, lila, violeta y tinta. El naranja es de Curbanas y
+   queda solo en su logo.
+   ====================================================================== */
+:root {
+  --arcos: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='108' height='54' viewBox='0 0 108 54'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='2' stroke-opacity='0.08'%3E%3Cpath d='M0 54 A54 54 0 0 1 108 54'/%3E%3Cpath d='M13.5 54 A40.5 40.5 0 0 1 94.5 54'/%3E%3Cpath d='M27 54 A27 27 0 0 1 81 54'/%3E%3Cpath d='M40.5 54 A13.5 13.5 0 0 1 67.5 54'/%3E%3C/g%3E%3C/svg%3E");
+  --sec-y: clamp(44px, 6.4vh, 72px);
+  --sec-x: max(var(--pad-x), calc((100% - 1240px) / 2));
+}
+
+/* todas las secciones a sangre, con el mismo ritmo vertical */
+.intro.intro-impact, .apto, .split.split-ed, .zones.zones-tabs, .deck-section,
+.backed.backed-ed, .typologies, .compare, .where.where-ed, .faq-section, .schedule {
+  max-width: none !important; width: 100% !important; margin: 0 !important;
+  padding: var(--sec-y) var(--sec-x) !important;
+}
+
+/* ---------- barra y botones */
+.nav .nav-cta, .btn-ink:not(.deck .btn), .split-ed .split-copy .btn-ink {
+  background: linear-gradient(135deg, #8576c4 0%, var(--violet) 60%, #574a8f 100%) !important;
+  color: #fff !important; box-shadow: 0 12px 26px -14px rgba(107, 93, 165, 0.9) !important;
+}
+
+/* ---------- portada: una sola pantalla, velo violeta */
+@media (min-width: 861px) {
+  .hero2 { height: clamp(600px, calc(100vh - 0px), 75vw) !important; }
+  .hero2-img { object-position: center 28% !important; }
+}
+.hero2-shade { background: linear-gradient(90deg, rgba(32, 48, 80, 0.94) 0%, rgba(56, 58, 105, 0.76) 28%, rgba(90, 80, 145, 0.28) 50%, rgba(107, 93, 165, 0) 66%) !important; }
+
+/* ---------- el proyecto: azul cielo */
+.intro.intro-impact { background: var(--arcos) 0 0 / 108px 54px, linear-gradient(120deg, #6f97d8 0%, var(--sky) 45%, var(--sky-soft) 100%); }
+.intro-impact .intro-kicker, .intro-impact .stat dt { color: var(--ink) !important; }
+.intro-impact .intro-lede { color: var(--ink) !important; }
+.intro-impact .intro-claim { display: flex !important; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.intro-impact .intro-claim span {
+  padding: 12px 26px; border-radius: 999px; font-size: clamp(1rem, 2vw, 1.7rem) !important; line-height: 1.1;
+  color: #fff !important; background: var(--ink); -webkit-text-fill-color: currentColor;
+}
+.intro-impact .intro-claim .pil-privado { background: var(--lilac); color: var(--ink) !important; }
+.intro-impact .intro-claim .pil-organico { background: #fff; color: #2f5fae !important; }
+.intro-impact .intro-claim .pil-social { background: var(--violet); }
+.intro-impact .stats { margin-top: 26px !important; background: #fff; border: 0 !important; border-radius: 24px; padding: 6px 0; box-shadow: var(--shadow-card); }
+.intro-impact .intro-more[open] .features { background: #fff; border-radius: 24px; padding: clamp(20px, 3vw, 40px); }
+
+/* ---------- tu apartamento: lila claro */
+.apto { background: linear-gradient(180deg, var(--lilac-soft), #fff) !important; }
+@media (min-width: 861px) { .apto-media { aspect-ratio: 16 / 10; } }
+
+/* ---------- apartamento modelo: violeta */
+.split.split-ed { background: var(--arcos) 0 0 / 108px 54px, linear-gradient(135deg, #7d6fbb 0%, var(--violet) 45%, #463b7c 100%) !important; }
+.split-ed .sec-kicker, .split-ed .split-tag { color: #ece8f5 !important; }
+.split-ed .sec-kicker::before { background: #ece8f5 !important; }
+.split-ed .split-copy .btn-ink { background: #fff !important; color: var(--ink) !important; }
+
+/* ---------- zonas sociales: el fondo toma el color del ambiente activo */
+.zones.zones-tabs { background: #c6d5f3; transition: background-color 0.5s ease; padding-inline: max(var(--pad-x), calc((100% - 1520px) / 2)) !important; }
+.zones.zones-tabs:has(#ztab-privado.is-active) { background: #d3cbe8; }
+.zones.zones-tabs:has(#ztab-organico.is-active) { background: #a9c3ec; }
+.zones.zones-tabs:has(#ztab-social.is-active) { background: #b9aedd; }
+.zones-tabs .sec-kicker, .zones-tabs .zhint, .zones-tabs .zones-head p { color: var(--ink) !important; }
+.zplano { color: var(--ink); font-weight: 700; white-space: nowrap; }
+@media (min-width: 1021px) { .zones-tabs .zpanel-det .zviewer-fig img { height: clamp(440px, 58vh, 600px) !important; } .ztab { height: 112px; } }
+
+/* ---------- plan de pagos: blanco, las tarjetas llevan el color */
+.deck-section { background: #fff; }
+.deck-head { margin-bottom: 26px !important; }
+.deck-head h2 br, .backed-ed > h2 br, .where-ed .where-head h2 br { display: none; }
+
+/* ---------- respaldo: tinta */
+.backed.backed-ed { background: var(--arcos) 0 0 / 108px 54px, linear-gradient(135deg, #2b4274 0%, var(--ink) 60%, #1a2745 100%) !important; color: #fff; }
+.backed-ed > h2, .backed-ed .backed-body p, .backed-ed .backed-body strong, .backed-ed .backed-facts dt, .backed-ed .backed-facts small { color: #fff !important; }
+.backed-ed .sec-kicker, .backed-ed .backed-facts dd { color: var(--lilac) !important; }
+.backed-ed .backed-facts > div { border-color: rgba(255, 255, 255, 0.24) !important; }
+.backed-ed .backed-logos { margin-top: 24px !important; padding: 0 !important; background: none !important; box-shadow: none !important; border-top: 1px solid rgba(255, 255, 255, 0.2); }
+.backed-ed .backed-logos figure { padding-block: 20px 0 !important; }
+
+/* ---------- áreas y 360: lila */
+.typologies { background: linear-gradient(180deg, var(--lilac) 0%, #d5cfe8 100%) !important; padding-bottom: 28px !important; }
+.typologies .sec-kicker, .typologies .typologies-head p, .typologies .tc-guide, .typologies .typo-count, .typologies .legal-note { color: var(--ink) !important; opacity: 1; }
+.typologies .typologies-head, .typologies .tc-guide { margin-bottom: 16px !important; }
+@media (min-width: 861px) {
+  .typology-card .typology-media img { height: 250px; aspect-ratio: auto; object-fit: contain; }
+  .typology-specs li { padding-top: 5px !important; padding-bottom: 5px !important; }
+}
+.compare { background: #d5cfe8 !important; padding-top: 20px !important; }
+.compare .sec-kicker { display: none; }
+.compare-head h2 { font-size: clamp(1.5rem, 2.4vw, 2.2rem) !important; }
+@media (min-width: 861px) { .spot360-card { aspect-ratio: 21 / 9; } }
+
+/* ---------- ubicación: azul cielo */
+.where.where-ed { background: linear-gradient(120deg, var(--sky-soft) 0%, #9dbbe9 100%) !important; }
+.where-ed > .where-head { margin-bottom: 26px !important; }
+.where-ed > .where-head h2 { font-size: clamp(1.9rem, 3vw, 2.7rem) !important; }
+@media (min-width: 1021px) {
+  .where.where-ed { row-gap: 0 !important; align-items: start !important; grid-template-columns: 1.9fr 1fr !important; }
+}
+.where-ed > .where-head .sec-kicker, .where-ed > .where-head p { color: var(--ink) !important; }
+
+/* ---------- preguntas: título al lado, acordeón a la derecha */
+.faq-section { background: #fff; }
+.faq-item { background: var(--lilac-soft) !important; border-color: transparent !important; }
+.faq-item[open] { background: var(--sky-tint) !important; }
+@media (min-width: 861px) {
+  .faq-section { display: grid; grid-template-columns: 1fr 1.7fr; gap: clamp(28px, 5vw, 80px); align-items: start; text-align: left; }
+  .faq-section .faq { margin: 0; max-width: none; gap: 10px; }
+  .faq-item summary, .faq-item p { text-align: left !important; max-width: none; margin: 0; }
+}
+
+/* ---------- agenda y pie */
+.schedule { background: var(--arcos) 0 0 / 108px 54px, linear-gradient(135deg, #7d6fbb 0%, var(--violet) 40%, #37406f 100%) !important; }
+.schedule .schedule-sub { margin-bottom: 20px !important; color: #fff !important; }
+@media (max-width: 860px) {
+  .footer-grid { grid-template-columns: 1fr 1fr !important; gap: 24px 20px !important; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-grid a { overflow-wrap: anywhere; }
+  .sched-switch { border-radius: 26px !important; }
+}
