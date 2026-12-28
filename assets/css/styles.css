@@ -2341,9 +2341,7 @@ body::before {
   height: 56.28vw;
   background: var(--black-plate); color: #fff;
 }
-/* el render es 4:3 y la portada 16:9: el 35% deja completos el remate de
-   la torre y el letrero de la portería. */
-.hero2-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
+.hero2-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero2-shade {
   position: absolute; inset: 0;
   background: linear-gradient(90deg, rgba(14, 23, 41, 0.92) 0%, rgba(14, 23, 41, 0.78) 28%, rgba(14, 23, 41, 0.36) 50%, rgba(14, 23, 41, 0) 68%);
