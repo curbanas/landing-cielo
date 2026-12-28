@@ -206,3 +206,19 @@
   .zones-tabs #zona-organico .zdet { grid-template-columns: 1fr !important; }
   .zones-tabs .zpanel-det .zsub-btn { padding: 8px 12px !important; font-size: 0.8rem !important; white-space: nowrap; }
 }
+
+/* ---------- portada: altura y precio resaltados en dos recuadros de tinta */
+.hero2 .hero2-keys { display: grid !important; grid-template-columns: 1fr 1fr; gap: 12px !important; width: 100%; border: 0 !important; }
+.hero2 .hero2-keys li, .hero2 .hero2-keys li + li {
+  padding: 18px 20px !important; border: 0 !important; border-radius: 18px;
+  background: linear-gradient(135deg, #2b4274 0%, var(--ink) 70%); box-shadow: 0 16px 30px -20px rgba(14, 23, 41, 0.7);
+}
+.hero2 .hero2-keys strong { color: #fff !important; font-size: clamp(1.9rem, 3.1vw, 3.1rem) !important; }
+.hero2 .hero2-keys strong small { color: var(--lilac) !important; font-size: 0.34em !important; }
+.hero2 .hero2-keys span { color: #e3dcf3 !important; font-size: 0.7rem !important; letter-spacing: 0.06em !important; }
+@media (max-width: 860px) {
+  .hero2 .hero2-keys { gap: 10px !important; }
+  .hero2 .hero2-keys li, .hero2 .hero2-keys li + li { padding: 14px !important; }
+  .hero2 .hero2-keys strong { font-size: clamp(1.45rem, 6.8vw, 2.1rem) !important; }
+  .hero2 .hero2-keys span { font-size: 0.62rem !important; }
+}
